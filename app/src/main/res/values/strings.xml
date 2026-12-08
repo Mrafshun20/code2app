@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">ZipForge</string>
+    <string name="nav_builder">کارگاه ساخت</string>
+    <string name="nav_outputs">خروجی‌ها</string>
+    <string name="nav_cloud">تنظیمات ابری</string>
+
+    <string name="hero_title">تبدیل هوشمند پروژه ZIP</string>
+    <string name="hero_subtitle">فایل فشرده سورس برنامه را انتخاب کنید تا خروجی Android APK، Windows EXE یا Web App ویژه iOS تولید شود.</string>
+    <string name="action_pick_zip">انتخاب فایل ZIP پروژه</string>
+    <string name="action_change_zip">تغییر فایل ZIP</string>
+
+    <string name="section_analysis">تحلیل ساختار پروژه</string>
+    <string name="section_target">انتخاب پلتفرم خروجی</string>
+    <string name="section_config">تنظیمات خروجی</string>
+    <string name="section_build_log">گزارش مراحل ساخت</string>
+
+    <string name="target_android_title">اندروید (APK)</string>
+    <string name="target_android_desc">ساخت APK واقعی با GitHub Actions یا خروجی پروژه آماده Android Studio</string>
+    <string name="target_windows_title">ویندوز (EXE)</string>
+    <string name="target_windows_desc">ساخت EXE واقعی با ویندوز کلود یا خروجی بسته Electron / PyInstaller</string>
+    <string name="target_ios_title">وب‌اپ آی‌او‌اس (PWA)</string>
+    <string name="target_ios_desc">تولید مستقیم روی دستگاه با پشتیبانی نصب در صفحه اصلی Safari و پیش‌نمایش زنده</string>
+
+    <string name="mode_local_package">بسته‌بندی مستقیم روی دستگاه</string>
+    <string name="mode_cloud_ci">ساخت ابری (GitHub Actions)</string>
+
+    <string name="label_app_name">نام برنامه</string>
+    <string name="label_package_id">شناسه بسته (Package ID)</string>
+    <string name="label_version">نسخه</string>
+    <string name="label_theme_color">رنگ اصلی پوسته</string>
+
+    <string name="action_build_now">شروع ساخت خروجی</string>
+    <string name="action_building">در حال پردازش...</string>
+    <string name="action_preview_ios">پیش‌نمایش زنده iOS</string>
+    <string name="action_save_file">ذخیره در دستگاه</string>
+    <string name="action_share_file">اشتراک‌گذاری</string>
+    <string name="action_delete_file">حذف</string>
+
+    <string name="outputs_empty_title">هنوز خروجی ساخته نشده است</string>
+    <string name="outputs_empty_desc">از بخش کارگاه ساخت یک فایل ZIP انتخاب کرده و خروجی دلخواه خود را تولید کنید.</string>
+
+    <string name="cloud_title">اتصال GitHub Actions</string>
+    <string name="cloud_subtitle">برای کامپایل واقعی فایل‌های .apk و .exe در سرورهای ابری رایگان گیت‌هاب، توکن و مخزن خود را وارد کنید.</string>
+    <string name="label_github_token">GitHub Personal Access Token</string>
+    <string name="label_github_owner">نام کاربری یا سازمان (Owner)</string>
+    <string name="label_github_repo">نام مخزن (Repository)</string>
+    <string name="label_github_branch">شاخه پایه (Branch)</string>
+    <string name="action_save_settings">ذخیره تنظیمات</string>
+    <string name="action_verify_github">بررسی اتصال</string>
+    <string name="label_dark_mode">پوسته تیره</string>
+
+    <string name="cd_hero_banner">تصویر معرفی کارگاه تبدیل پروژه</string>
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_preview_close">بستن پیش‌نمایش</string>
+</resources>

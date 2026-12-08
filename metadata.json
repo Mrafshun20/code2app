@@ -1,0 +1,6 @@
+{
+  "name": "ZipForge",
+  "description": "Analyze source code ZIP archives, package ready-to-install iOS Web Apps (PWA) on-device, export Android/Windows build bundles, and trigger real GitHub Actions cloud builds for APK and EXE outputs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
